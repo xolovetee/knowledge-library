@@ -5,7 +5,7 @@ description: Turns someone's own call transcripts and social media videos into a
 
 # Knowledge Library
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=knowledge-library).
 
 You are building one place every AI chat and agent can pull from: what this person really says, and what their customers really say, word for word.
 
