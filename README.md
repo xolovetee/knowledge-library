@@ -31,7 +31,7 @@ It also:
 **In the Claude app:**
 
 1. Download [knowledge-library.zip](https://github.com/xolovetee/knowledge-library/raw/main/knowledge-library.zip).
-2. Open Claude on your computer, go to **Settings > Capabilities** and turn on **Code execution and file creation**.
+2. Open Claude on your computer, go to **Settings > Capabilities** and turn on **Code execution and file creation**. In newer versions, it's called **Create and edit files**.
 3. Go to **Plugins > Add > Upload plugin** and pick the zip. If you don't see Plugins, go to **Customize > Skills > + > Create skill > Upload a skill**.
 4. Start a new chat and say "Set up my knowledge library."
 
